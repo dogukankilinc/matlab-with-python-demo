@@ -38,7 +38,7 @@ You don't have to choose one ecosystem over the other:
    ```
 
 4. **Open and run the Live Script:**
-   Open `matlab_with_python_demo.mlx` in MATLAB (or run `matlab_with_python_demo.m` section by section).
+   Open `matlab_with_python_demo.mlx` in MATLAB and run it section by section.
 
 ---
 
@@ -47,7 +47,6 @@ You don't have to choose one ecosystem over the other:
 | File | Description |
 | :--- | :--- |
 | [`matlab_with_python_demo.mlx`](matlab_with_python_demo.mlx) | Interactive MATLAB Live Script containing all 8 steps with outputs and inline comments. |
-| [`matlab_with_python_demo.m`](matlab_with_python_demo.m) | Plain-text MATLAB script equivalent (easy to diff and read on GitHub). |
 | [`sample_algorithm.py`](sample_algorithm.py) | Standalone Python script/module executed untouched from MATLAB via `pyrunfile` and `py.`. |
 | [`requirements.txt`](requirements.txt) | Python dependencies (`numpy`, `opencv-python`, `CoolProp`). |
 | [`assets/`](assets/) | Sample output figures exported directly from MATLAB. |
